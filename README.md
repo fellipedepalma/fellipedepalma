@@ -1,4 +1,12 @@
-## Hi there 👋
+Olá! 👋 Sou Fellipe.
+
+Atualmente, estou focado em aprofundar meus conhecimentos em **Python** e suas aplicações. 
+Após uma pausa estratégica nos estudos, retomei minha graduação em **[Sistemas para Internet]** na **[Centro Universitário SENAC]**, com formatura prevista para o final de 2025.
+
+Estou em um momento de **transição de carreira** para a área de tecnologia e, embora ainda não esteja atuando profissionalmente como desenvolvedor, dedico meu tempo ao estudo e à criação de projetos práticos. 
+Meu objetivo é aplicar minhas habilidades e minha paixão por resolver problemas em uma primeira oportunidade na área o mais breve possível.
+
+![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=fellipedepalma&layout=compact)
 
 <!--
 **fellipedepalma/fellipedepalma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,4 +21,6 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fellipedepalma&show_icons=true)
 -->
