@@ -1,10 +1,17 @@
 Olá! 👋 Sou Fellipe.
 
-Atualmente, estou focado em aprofundar meus conhecimentos em **Python** e suas aplicações. 
-Após uma pausa estratégica nos estudos, retomei minha graduação em **[Sistemas para Internet]** na **[Centro Universitário SENAC]**, com formatura prevista para o final de 2025.
+Gosto de criar ferramentas que resolvem problemas reais. Hoje estou construindo:
 
-Estou em um momento de **transição de carreira** para a área de tecnologia e, embora ainda não esteja atuando profissionalmente como desenvolvedor, dedico meu tempo ao estudo e à criação de projetos práticos. 
-Meu objetivo é aplicar minhas habilidades e minha paixão por resolver problemas em uma primeira oportunidade na área o mais breve possível.
+## 🚧 O que estou construindo
+
+- **Nexus – Gerador de CPF / CNPJ** – extensão para Chrome e Firefox voltada a devs. Detecta formulários nas páginas e preenche os campos com dados fictícios.
+- **A-Prova** – micro-SaaS de aprovação de arte online para gráficas.
+- **Crystal** – CRM de WhatsApp que distribui as conversas entre os atendentes. Está em fase piloto e a ideia é evoluir para um SaaS.
+- **VCKB (Vibe Coding Kanban)** – quadro kanban aberto à comunidade para acompanhar projetos de vibe coding. Agentes de IA de qualquer ferramenta conseguem ler o quadro e saber o que falta fazer.
+
+## 🎓 Formação
+
+Cursando Sistemas para Internet no Centro Universitário SENAC (curso trancado, faltam 3 DPs para concluir rs).
 
 ![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=fellipedepalma&layout=compact)
 
